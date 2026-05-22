@@ -1,0 +1,143 @@
+/* Smart Meeting Planner - Modern UI Styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  color: #333;
+  padding: 30px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1f4e79;
+}
+
+h2 {
+  margin: 20px 0 10px;
+  color: #2c3e50;
+}
+
+label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 600;
+}
+
+textarea,
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dcdfe6;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+textarea:focus,
+input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.15);
+}
+
+textarea {
+  min-height: 180px;
+  resize: vertical;
+}
+
+button {
+  background: #1f7aec;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1667c8;
+  transform: translateY(-1px);
+}
+
+.section {
+  margin-top: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: white;
+  /* border-radius: 12px; */
+  /* overflow: hidden;  */
+}
+
+th {
+  background: #1f4e79;
+  color: white;
+  padding: 14px;
+  text-align: left;
+}
+
+td {
+  padding: 14px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+tr:hover {
+  background: #f8fbff;
+}
+
+.book-btn {
+  background: #27ae60;
+  padding: 8px 14px;
+  font-size: 14px;
+}
+
+.book-btn:hover {
+  background: #1f8a4c;
+}
+
+.calendar-box {
+  background: #f9fbfd;
+  padding: 18px;
+  border: 1px solid #e3e8ef;
+  border-radius: 12px;
+  margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+
+  table,
+  th,
+  td {
+    font-size: 14px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
