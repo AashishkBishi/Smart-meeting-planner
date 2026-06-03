@@ -136,10 +136,3 @@ smart-meeting-planner/
 * Recurring meeting support
 * Time zone handling
 
-## Contributing
-
-Contributions, suggestions, and bug reports are welcome. Feel free to open an issue or submit a pull request.
-
-## License
-
-This project is licensed under the MIT License.
