@@ -1,4 +1,4 @@
-# Smart Meeting Planner
+# Smart Meeting Planner 
 
 A simple meeting scheduling application built with FastAPI that helps teams find available meeting times without manually comparing calendars. Just provide participants' busy schedules, and the system suggests the best available slots within working hours.
 
